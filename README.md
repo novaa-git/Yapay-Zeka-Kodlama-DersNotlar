@@ -1,1 +1,1 @@
-Açıköğretim Yapay Zeka Destekli Kodlama Ders Notları 
+Yapay Zeka Destekli Kodlama Ders Notları 
