@@ -7,4 +7,6 @@ Yapay Zeka Destekli Kodlama Ders Notları
 3- Report Designer GUI / Report Server - Client 
 4- Mobile GUI Component
 5- Master - Detail Grid
+6- Digital Twin
+7- Web Video Capture
  
